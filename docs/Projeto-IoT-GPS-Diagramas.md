@@ -29,15 +29,15 @@ C4Context
 
 ```mermaid
 graph TD
-    A[ESP32 / Arduino IoT Device] -->|GPS + Sensor de Velocidade| B[Coleta de Dados]
-    B --> C[Processamento Local]
-    C -->|MQTT Publish| D[Broker MQTT / API REST]
-    D --> E[Servidor em Nuvem (Flask / Spring Boot)]
-    E --> F[Banco de Dados (PostgreSQL / MongoDB)]
-    E --> G[Serviço de Análise (Machine Learning)]
-    G --> H[Motor de Roteamento Otimizado]
+    A["ESP32 ou Arduino IoT Device"] -->|GPS e Sensor de Velocidade| B["Coleta de Dados"]
+    B --> C["Processamento Local"]
+    C -->|MQTT Publish| D["Broker MQTT ou API REST"]
+    D --> E["Servidor em Nuvem - Flask ou Spring Boot"]
+    E --> F["Banco de Dados - PostgreSQL ou MongoDB"]
+    E --> G["Serviço de Análise - Machine Learning"]
+    G --> H["Motor de Roteamento Otimizado"]
     H -->|Rotas Otimizadas| A
-    E --> I[Dashboard Web / App Móvel]
+    E --> I["Dashboard Web ou App Móvel"]
 ```
 
 **Descrição das Camadas:**  
